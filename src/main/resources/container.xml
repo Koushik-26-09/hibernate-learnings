@@ -1,0 +1,15 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.springframework.org/schema/beans  C:\Users\samudrala.koushik\Downloads\spring-beans-3-0.xsd">
+	<bean id="holiday" class="spring.Holiday" scope="singleton" lazy-init="true">
+		<property name="holidayname" value="Republic Day"/>
+		<property name="holidayDate" value="Jan 26"/>
+	</bean>
+	<bean id="holiday1" class="spring.Holiday" scope="singleton" lazy-init="true">
+	<constructor-arg   value="15 August"></constructor-arg>
+		<constructor-arg  value="independence day"></constructor-arg>
+		
+		
+	</bean>
+	
+</beans>
